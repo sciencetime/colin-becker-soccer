@@ -1,0 +1,10 @@
+      <section class="section" id="national">
+        <div class="section-head"><h2>${report_title} national reporting</h2><a class="text-link" href="${report_url}">Official ${report_org} statistics</a></div>
+        <p>$report_scope</p>
+        <div class="national-top">
+          <div class="panel honor"><strong>${national_assists} assists</strong><span>$assist_rank_note</span></div>
+          <div class="panel honor"><strong>${national_shots} shots</strong><span>$shots_note</span></div>
+          <div class="panel honor"><strong>${national_shots_on_goal} shots on goal</strong><span>$shots_on_goal_note</span></div>
+        </div>
+        <dl class="metrics national-metrics">$national_metrics</dl>
+      </section>

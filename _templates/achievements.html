@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101012">
+  <title>Achievements | ${full_name}</title>
+  <meta name="description" content="${full_name}’s collegiate and high school honors and ${milestone_year} career milestones.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Achievements | ${full_name}">
+  <meta property="og:description" content="${full_name}’s collegiate and high school honors and ${milestone_year} career milestones.">
+  <meta property="og:url" content="https://sciencetime.github.io/colin-becker-soccer/achievements.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://sciencetime.github.io/colin-becker-soccer/achievements.html">
+  <link rel="icon" href="assets/cb.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="achievements">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="${full_name} home"><span class="monogram" aria-hidden="true">CB</span><span>${first_upper} <b>${last_upper}</b></span></a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="profile.html">Player Profile</a><a href="statistics.html">Statistics</a><a href="film-room.html">Film Room</a><a href="achievements.html" aria-current="page">Achievements</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="banner">
+      <div class="wrap">
+        <p class="eyebrow">Honors &amp; milestones</p>
+        <h1>Achievements</h1>
+        <p class="lede">From ${high_school_name} district honors to collegiate All-Region recognition.</p>
+      </div>
+    </section>
+    <div class="wrap">
+      <section class="section two-col">
+        <article class="panel award">
+          <p class="eyebrow">Collegiate · ${award_year}</p>
+          <h2>$award_title</h2>
+          <p>$award_team</p>
+          <figure class="player-photo award-photo">
+            <img src="assets/images/colin-all-region.webp" srcset="assets/images/colin-all-region-480.webp 480w, assets/images/colin-all-region.webp 850w"
+             sizes="(max-width: 37rem) min(100vw - 4rem, 320px), 320px" width="850" height="1137"
+             alt="${full_name} in the ${award_photo_title} announcement graphic." loading="lazy" decoding="async">
+          </figure>
+        </article>
+        <article class="panel"><h2>High school honors</h2><p>${high_school_name}</p>
+          <ul class="record">
+$high_school_honors
+          </ul>
+        </article>
+      </section>
+      <section class="section"><h2>Collegiate milestones</h2>
+        <ol class="timeline">
+$milestones
+        </ol>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="brand" href="index.html" aria-label="${full_name} home"><span class="monogram" aria-hidden="true">CB</span><span>${first_upper} <b>${last_upper}</b></span></a>
+      <span>${team_display} · ${position}</span>
+      <a href="contact.html">Recruiting &amp; resources</a>
+    </div>
+  </footer>
+</body>
+</html>

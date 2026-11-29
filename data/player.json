@@ -1,0 +1,359 @@
+{
+  "identity": {
+    "first_name": "Colin",
+    "last_name": "Becker",
+    "hometown": "Houston, Texas",
+    "dominant_foot": "Left",
+    "height_inches": 72,
+    "weight_lbs": 155,
+    "previous_positions": [
+      "Left Wing",
+      "Striker"
+    ]
+  },
+  "teams": {
+    "boyce": {
+      "name": "Boyce College",
+      "display_name": "Boyce College Bulldogs",
+      "short_name": "Boyce"
+    },
+    "htx-ecnl": {
+      "name": "HTX ECNL/RL 07/08 South"
+    },
+    "htx-gold": {
+      "name": "HTX South 08 Gold"
+    },
+    "htx-south": {
+      "name": "HTX South"
+    },
+    "clear-lake": {
+      "name": "Clear Lake High School"
+    }
+  },
+  "academics": {
+    "college": {
+      "school": "boyce",
+      "major": "Business",
+      "gpa": null
+    },
+    "high_school": {
+      "school": "clear-lake",
+      "weighted_gpa": {
+        "value": 4.34,
+        "scale": 5.0
+      },
+      "unweighted_gpa": {
+        "value": 3.79,
+        "scale": 4.0
+      },
+      "sat": 1100
+    }
+  },
+  "playing_history": [
+    {
+      "team": "boyce",
+      "start_year": 2026,
+      "end_year": null
+    },
+    {
+      "team": "htx-ecnl"
+    },
+    {
+      "team": "htx-gold",
+      "club_season": "2024–25"
+    },
+    {
+      "team": "htx-south",
+      "club_season": "2023–24"
+    },
+    {
+      "team": "clear-lake"
+    }
+  ],
+  "club_seasons": [
+    {
+      "season": "2024–25",
+      "team": "htx-gold",
+      "appearances": 18,
+      "goals": 22,
+      "assists": 8
+    },
+    {
+      "season": "2023–24",
+      "team": "htx-south",
+      "appearances": 20,
+      "goals": 27,
+      "assists": 11
+    }
+  ],
+  "featured_collegiate_season": 2026,
+  "collegiate_seasons": [
+    {
+      "year": 2026,
+      "team": "boyce",
+      "class_year": "Freshman",
+      "jersey": 17,
+      "positions": [
+        "Right Wing"
+      ],
+      "player_profile_url": "https://www.boycebulldogs.com/sports/msoc/2026-27/bios/becker_colin_txhy",
+      "team_stats": {
+        "overall": {
+          "appearances": 19,
+          "starts": 19,
+          "goals": 5,
+          "assists": 10,
+          "shots": 61,
+          "game_winning_goals": 1
+        },
+        "conference": {
+          "appearances": 4,
+          "starts": 4,
+          "goals": 1,
+          "assists": 4,
+          "shots": 22,
+          "game_winning_goals": 1
+        }
+      },
+      "national_reporting": {
+        "organization": "NCCAA",
+        "division": "Division II",
+        "appearances": 17,
+        "assists": 10,
+        "shots": 60,
+        "shots_on_goal": 36,
+        "assists_rank": {
+          "place": 3,
+          "tied": true
+        },
+        "shots_listed": true,
+        "shots_on_goal_listed": true,
+        "url": "https://thenccaa.org/stats.aspx?path=msoc2&year=2026"
+      },
+      "match_log_complete": true,
+      "matches": [
+        {
+          "date": "2026-09-05",
+          "opponent": "The Crown College (TN)",
+          "team_goals": 10,
+          "opponent_goals": 0,
+          "goals": 0,
+          "assists": 1
+        },
+        {
+          "date": "2026-09-07",
+          "opponent": "Asbury",
+          "team_goals": 0,
+          "opponent_goals": 0,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-09-12",
+          "opponent": "Kuyper",
+          "team_goals": 4,
+          "opponent_goals": 1,
+          "goals": 0,
+          "assists": 1
+        },
+        {
+          "date": "2026-09-15",
+          "opponent": "Kentucky Christian",
+          "team_goals": 5,
+          "opponent_goals": 1,
+          "goals": 0,
+          "assists": 1
+        },
+        {
+          "date": "2026-09-17",
+          "opponent": "Indiana Wesleyan",
+          "team_goals": 0,
+          "opponent_goals": 12,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-09-19",
+          "opponent": "Welch College",
+          "team_goals": 9,
+          "opponent_goals": 0,
+          "goals": 0,
+          "assists": 2
+        },
+        {
+          "date": "2026-09-24",
+          "opponent": "Alice Lloyd",
+          "team_goals": 0,
+          "opponent_goals": 0,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-09-28",
+          "opponent": "Appalachian Bible",
+          "team_goals": 6,
+          "opponent_goals": 0,
+          "goals": 1,
+          "assists": 1
+        },
+        {
+          "date": "2026-10-03",
+          "opponent": "Midway",
+          "team_goals": 2,
+          "opponent_goals": 6,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-10-06",
+          "opponent": "Georgetown (KY)",
+          "team_goals": 0,
+          "opponent_goals": 2,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-10-10",
+          "opponent": "Ohio Christian",
+          "team_goals": 0,
+          "opponent_goals": 3,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-10-13",
+          "opponent": "UC Clermont",
+          "team_goals": 5,
+          "opponent_goals": 1,
+          "goals": 0,
+          "assists": 1
+        },
+        {
+          "date": "2026-10-21",
+          "opponent": "Great Lakes Christian",
+          "team_goals": 2,
+          "opponent_goals": 2,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-10-24",
+          "opponent": "Appalachian Bible",
+          "team_goals": 7,
+          "opponent_goals": 0,
+          "goals": 0,
+          "assists": 2
+        },
+        {
+          "date": "2026-10-27",
+          "opponent": "Welch College",
+          "team_goals": 17,
+          "opponent_goals": 1,
+          "goals": 3,
+          "assists": 0
+        },
+        {
+          "date": "2026-11-05",
+          "opponent": "Alice Lloyd",
+          "team_goals": 2,
+          "opponent_goals": 0,
+          "goals": 1,
+          "assists": 0
+        },
+        {
+          "date": "2026-11-16",
+          "opponent": "Crown College",
+          "team_goals": 1,
+          "opponent_goals": 2,
+          "goals": 0,
+          "assists": 1
+        },
+        {
+          "date": "2026-11-17",
+          "opponent": "Central Bible University",
+          "team_goals": 1,
+          "opponent_goals": 2,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "date": "2026-11-19",
+          "opponent": "Randall University",
+          "team_goals": 1,
+          "opponent_goals": 3,
+          "goals": 0,
+          "assists": 0
+        }
+      ],
+      "featured_honor": "2026-all-region",
+      "featured_milestone": "2026-national-tournament"
+    }
+  ],
+  "honors": {
+    "2026-all-region": {
+      "year": 2026,
+      "team": "boyce",
+      "level": "collegiate",
+      "title": "NCCAA Second Team All-Region"
+    },
+    "2026-all-district": {
+      "year": 2026,
+      "team": "clear-lake",
+      "level": "high_school",
+      "title": "Second Team All-District",
+      "class_year": "Senior"
+    },
+    "2026-coachs-mvp": {
+      "year": 2026,
+      "team": "clear-lake",
+      "level": "high_school",
+      "title": "Coach’s MVP"
+    },
+    "2025-all-district": {
+      "year": 2025,
+      "team": "clear-lake",
+      "level": "high_school",
+      "title": "Second Team All-District",
+      "class_year": "Junior"
+    }
+  },
+  "milestones": [
+    {
+      "date": "2026-09-05",
+      "title": "First recorded collegiate assist"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "First recorded collegiate goal"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "First collegiate hat trick"
+    },
+    {
+      "id": "2026-national-tournament",
+      "date": "2026-11",
+      "title": "NCCAA Division II National Championship tournament participation",
+      "dashboard_label": "NCCAA Division II National Championship tournament participant"
+    },
+    {
+      "date": "2026-11",
+      "honor": "2026-all-region"
+    }
+  ],
+  "photography": {
+    "night-action": {
+      "season": 2026,
+      "uniform": "black"
+    },
+    "gameday": {
+      "season": 2026
+    },
+    "red-action": {
+      "uniform": "red"
+    },
+    "all-region": {
+      "honor": "2026-all-region"
+    }
+  }
+}

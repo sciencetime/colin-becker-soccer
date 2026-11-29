@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101012">
+  <title>Player Profile | ${full_name}</title>
+  <meta name="description" content="${full_name}’s position, physical profile, playing history and academics.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Player Profile | ${full_name}">
+  <meta property="og:description" content="${full_name}’s position, physical profile, playing history and academics.">
+  <meta property="og:url" content="https://sciencetime.github.io/colin-becker-soccer/profile.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://sciencetime.github.io/colin-becker-soccer/profile.html">
+  <link rel="icon" href="assets/cb.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="profile">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="${full_name} home"><span class="monogram" aria-hidden="true">CB</span><span>${first_upper} <b>${last_upper}</b></span></a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="profile.html" aria-current="page">Player Profile</a><a href="statistics.html">Statistics</a><a href="film-room.html">Film Room</a><a href="achievements.html">Achievements</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="banner">
+      <div class="wrap">
+        <p class="eyebrow">Player Profile</p>
+        <h1>On the ${position_lower}</h1>
+        <p class="lede">${team_display} · ${year} ${class_lower}</p>
+      </div>
+    </section>
+    <section class="wrap section profile-overview">
+      <div>
+        <h2>Player overview</h2>
+        <p class="lede">$player_bio</p>
+        <dl class="metrics profile-metrics">$profile_metrics</dl>
+      </div>
+      <figure class="player-photo">
+        <img src="assets/images/colin-gameday.webp" srcset="assets/images/colin-gameday-480.webp 480w, assets/images/colin-gameday.webp 850w"
+             sizes="(max-width: 37rem) min(100vw - 2rem, 320px), 320px" width="850" height="1127"
+             alt="${full_name} poses in his ${gameday_team} No. ${gameday_jersey} jersey in a gameday graphic." loading="lazy" decoding="async">
+      </figure>
+    </section>
+    <section class="wrap section two-col">
+      <article class="panel"><h2>Playing history</h2>
+        <ul class="record">
+$playing_history
+        </ul>
+      </article>
+      <article class="panel"><h2>Academics</h2>
+        <h3>$college_name</h3><p>$major major · College GPA $college_gpa</p>
+        <h3>$high_school_name</h3>
+        <dl class="details"><div><dt>Weighted GPA</dt><dd>$weighted_gpa</dd></div><div><dt>Unweighted GPA</dt><dd>$unweighted_gpa</dd></div><div><dt>SAT</dt><dd>$sat</dd></div></dl>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="brand" href="index.html" aria-label="${full_name} home"><span class="monogram" aria-hidden="true">CB</span><span>${first_upper} <b>${last_upper}</b></span></a>
+      <span>${team_display} · ${position}</span>
+      <a href="contact.html">Recruiting &amp; resources</a>
+    </div>
+  </footer>
+</body>
+</html>
