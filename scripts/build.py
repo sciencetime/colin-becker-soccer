@@ -216,6 +216,46 @@ def timeline(milestones, honors):
     return '\n'.join(entries)
 
 
+def career_range(stage):
+    end = stage['end'] if stage['end'] is not None else 'present'
+    return f"{stage['start']}–{end}"
+
+
+def career_photos(photos, stage):
+    records = [photo for photo in photos.values() if photo.get('stage') == stage]
+    records.sort(key=lambda photo: not photo.get('featured', False))
+    figures = []
+    for photo in records:
+        sizes = photo['sizes']
+        source = sizes[-1]
+        srcset = ', '.join(f"assets/images/{size['file']} {size['width']}w" for size in sizes)
+        featured = photo.get('featured', False)
+        css_class = 'career-photo career-photo-feature' if featured else 'career-photo'
+        sizes_hint = '(max-width: 37rem) 90vw, 38vw' if featured else '(max-width: 37rem) 45vw, 22vw'
+        figures.append(
+            f'            <figure class="{css_class}">'
+            f'<img src="assets/images/{html(source["file"])}" srcset="{html(srcset)}" sizes="{sizes_hint}" '
+            f'width="{source["width"]}" height="{source["height"]}" alt="{html(photo["alt"])}" '
+            'loading="lazy" decoding="async"></figure>'
+        )
+    return '\n'.join(figures)
+
+
+def highlight_cards(records):
+    cards = []
+    for record in records:
+        video_id = record['video_id']
+        values = {
+            'highlight_title': record['title'], 'highlight_event': record['event'],
+            'highlight_period': record['period'], 'highlight_url': record['url'],
+            'highlight_thumbnail': f'https://i.ytimg.com/vi/{video_id}/hqdefault.jpg',
+            'highlight_embed': f'https://www.youtube.com/embed/{video_id}',
+        }
+        partial = 'highlight.partial' if record.get('embeddable') else 'highlight-link.partial'
+        cards.append(template(partial, {key: html(value) for key, value in values.items()}).rstrip())
+    return '\n'.join(cards)
+
+
 def render(data):
     identity, teams, academics = data['identity'], data['teams'], data['academics']
     seasons = {season['year']: season for season in data['collegiate_seasons']}
@@ -264,7 +304,17 @@ def render(data):
 
     college, school = academics['college'], academics['high_school']
     weighted, unweighted = school['weighted_gpa'], school['unweighted_gpa']
+    progression = data['career_progression']
+    club_path = ' · '.join(teams[record['team']]['name'] for record in reversed(data['club_seasons']))
+    collegiate_path = ' · '.join(dict.fromkeys(
+        teams[record['team']].get('display_name', teams[record['team']]['name'])
+        for record in sorted(seasons.values(), key=lambda item: item['year'])
+    ))
     values = {
+        'club_range': career_range(progression['club']),
+        'high_school_range': career_range(progression['high_school']),
+        'collegiate_range': career_range(progression['collegiate']),
+        'club_path': club_path, 'collegiate_path': collegiate_path,
         'first_name': first, 'last_name': last, 'full_name': full_name,
         'first_upper': first.upper(), 'last_upper': last.upper(),
         'year': year, 'team_name': team['name'], 'team_short': team_short,
@@ -315,6 +365,9 @@ def render(data):
             ('Jersey', f"#{season['jersey']}"), ('Hometown', identity['hometown']),
         ]),
         'playing_history': playing_history(data, clubs),
+        'club_photos': career_photos(photo, 'club'),
+        'high_school_photos': career_photos(photo, 'high_school'),
+        'club_highlights': highlight_cards(data['historical_highlights']),
         'derived_metrics': metrics([
             ('Starting percentage', rate(starts, games, 1, percent=True)),
             ('Contributions / appearance', rate(overall['Goal contributions'], games, 2)),

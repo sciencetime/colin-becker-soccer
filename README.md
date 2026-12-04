@@ -40,3 +40,9 @@ For club and high school rows, enter the first reported number in `games` and ad
 Add footage to the existing collegiate match record using `"video": {"platform": "YouTube", "url": "https://..."}` with the verified provider label and supplied HTTPS destination. Use `"video": {"status": "not_streamed"}` for a confirmed unstreamed match. Omit `video` when no link has been supplied. The generator uses this record in both the Statistics match log and Film Room. Provider links open externally, and their access and playback terms may vary.
 
 The Film Room lists matches across recorded collegiate seasons. Match links and footage statuses are present in static HTML. The season, opponent and goal-contribution filters enhance that content when JavaScript is available.
+
+## Historical media
+
+`career_progression` defines the date ranges shown on the profile. Historical entries under `photography` contain their club or high-school stage, alt text and WebP variants in ascending width order. Store the variants in `assets/images` and keep the supplied framing. Set `featured` on the lead photo for its stage.
+
+`historical_highlights` holds the club video title, event, period, platform, YouTube video ID and direct watch URL. Set `embeddable` only after verifying that YouTube permits embedded playback. The direct link is shown on every video card.

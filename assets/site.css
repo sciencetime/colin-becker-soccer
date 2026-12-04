@@ -156,3 +156,33 @@ select { color: var(--white); background: var(--panel); border: 1px solid var(--
 .film-filters select { min-width: 0; max-width: 100%; }
 #film-table td:nth-child(4), #film-table td:nth-child(7),
 #film-table td:last-child a, #match-table td:last-child a { white-space: nowrap; }
+
+.career-stages { display: grid; gap: 1rem; }
+.career-stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
+.career-stage h3, .highlight-card h3 { margin-top: 0; }
+.career-stage .eyebrow { margin-bottom: .45rem; }
+.career-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; align-items: start; }
+.school-gallery { grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); }
+.career-photo { margin: 0; border: 1px solid var(--line); }
+.career-photo img { display: block; width: 100%; height: auto; }
+.career-photo-feature { border-color: var(--accent); }
+.collegiate-stage { border-left: 3px solid var(--crimson); }
+.career-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-self: center; }
+.highlight-cards { align-items: start; }
+.highlight-player { margin-bottom: .75rem; }
+.highlight-player summary { cursor: pointer; list-style: none; }
+.highlight-player summary::-webkit-details-marker { display: none; }
+.highlight-preview { display: grid; place-items: center; position: relative; }
+.highlight-preview img, .highlight-thumbnail { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #101012; }
+.highlight-thumbnail { margin-bottom: .75rem; }
+.highlight-preview span { position: absolute; padding: .45rem .8rem; background: #101012; color: var(--white); font-weight: 700; border: 1px solid var(--accent); }
+.highlight-close { display: none; color: var(--accent); padding: .4rem 0; }
+.highlight-player[open] .highlight-preview { display: none; }
+.highlight-player[open] .highlight-close { display: inline-block; }
+.highlight-player iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; }
+
+@media (max-width: 37rem) {
+  .career-stage { grid-template-columns: minmax(0, 1fr); }
+  .school-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .career-photo-feature { grid-column: 1 / -1; }
+}

@@ -1,0 +1,16 @@
+          <article class="panel highlight-card">
+            <h3>$highlight_title</h3>
+            <p>$highlight_event · $highlight_period</p>
+            <details class="highlight-player">
+              <summary>
+                <span class="highlight-preview">
+                  <img src="$highlight_thumbnail" alt="" width="480" height="360" loading="lazy" decoding="async">
+                  <span>Open video player</span>
+                </span>
+                <span class="highlight-close">Collapse video player</span>
+              </summary>
+              <iframe src="$highlight_embed" title="$highlight_title" width="560" height="315" loading="lazy"
+                      referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            </details>
+            <a class="text-link" href="$highlight_url" aria-label="Watch on YouTube: $highlight_title">Watch on YouTube</a>
+          </article>

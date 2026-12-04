@@ -463,6 +463,87 @@
     },
     "all-region": {
       "honor": "2026-all-region"
+    },
+    "high-school-field": {
+      "stage": "high_school",
+      "alt": "Colin in a navy kit and red cleats walking across the field.",
+      "sizes": [
+        {
+          "file": "high-school-field-360.webp",
+          "width": 360,
+          "height": 540
+        },
+        {
+          "file": "high-school-field-720.webp",
+          "width": 720,
+          "height": 1080
+        }
+      ]
+    },
+    "high-school-night-action": {
+      "stage": "high_school",
+      "alt": "Colin in a navy No. 19 kit running toward the ball under the stadium lights.",
+      "sizes": [
+        {
+          "file": "high-school-night-action-360.webp",
+          "width": 360,
+          "height": 360
+        },
+        {
+          "file": "high-school-night-action-720.webp",
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "featured": true
+    },
+    "high-school-portrait": {
+      "stage": "high_school",
+      "alt": "Colin in a navy No. 19 jersey holding a soccer ball in front of the net.",
+      "sizes": [
+        {
+          "file": "high-school-portrait-360.webp",
+          "width": 360,
+          "height": 445
+        },
+        {
+          "file": "high-school-portrait-720.webp",
+          "width": 720,
+          "height": 890
+        }
+      ]
+    },
+    "club-action": {
+      "stage": "club",
+      "alt": "A player in white approaches the ball as two opponents close in on a grass field.",
+      "sizes": [
+        {
+          "file": "club-action-360.webp",
+          "width": 360,
+          "height": 202
+        },
+        {
+          "file": "club-action-720.webp",
+          "width": 720,
+          "height": 405
+        }
+      ]
+    },
+    "club-match": {
+      "stage": "club",
+      "alt": "Players in navy and white run across the turf in front of the bleachers.",
+      "sizes": [
+        {
+          "file": "club-match-360.webp",
+          "width": 360,
+          "height": 270
+        },
+        {
+          "file": "club-match-720.webp",
+          "width": 720,
+          "height": 540
+        }
+      ]
     }
   },
   "high_school_seasons": [
@@ -497,6 +578,40 @@
       "goals": 0,
       "assists": 0,
       "substitute_games": 16
+    }
+  ],
+  "career_progression": {
+    "club": {
+      "start": 2022,
+      "end": 2026
+    },
+    "high_school": {
+      "start": 2023,
+      "end": 2026
+    },
+    "collegiate": {
+      "start": 2026,
+      "end": null
+    }
+  },
+  "historical_highlights": [
+    {
+      "title": "2025 Directors Cup",
+      "event": "Directors Cup",
+      "period": "2025",
+      "platform": "YouTube",
+      "video_id": "VDjk4smmtPo",
+      "url": "https://youtu.be/VDjk4smmtPo",
+      "embeddable": true
+    },
+    {
+      "title": "December 2025 Sports Showcase",
+      "event": "Sports Showcase",
+      "period": "December 2025",
+      "platform": "YouTube",
+      "video_id": "3xhkFRpmvw8",
+      "url": "https://youtu.be/3xhkFRpmvw8",
+      "embeddable": true
     }
   ]
 }

@@ -1,0 +1,6 @@
+          <article class="panel highlight-card">
+            <h3>$highlight_title</h3>
+            <p>$highlight_event · $highlight_period</p>
+            <img class="highlight-thumbnail" src="$highlight_thumbnail" alt="" width="480" height="360" loading="lazy" decoding="async">
+            <a class="text-link" href="$highlight_url" aria-label="Watch on YouTube: $highlight_title">Watch on YouTube</a>
+          </article>
