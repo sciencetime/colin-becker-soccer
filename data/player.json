@@ -8,7 +8,9 @@
     "weight_lbs": 155,
     "previous_positions": [
       "Left Wing",
-      "Striker"
+      "Striker",
+      "Left Back",
+      "Right Back"
     ]
   },
   "teams": {
@@ -18,16 +20,22 @@
       "short_name": "Boyce"
     },
     "htx-ecnl": {
-      "name": "HTX ECNL/RL 07/08 South"
+      "name": "HTX South 07/08 ECNL/RL"
     },
     "htx-gold": {
       "name": "HTX South 08 Gold"
     },
     "htx-south": {
-      "name": "HTX South"
+      "name": "HTX South 08 Gold/Black"
     },
     "clear-lake": {
       "name": "Clear Lake High School"
+    },
+    "dynamo-orange": {
+      "name": "Dynamo South 08 Orange"
+    },
+    "clear-lake-varsity": {
+      "name": "Clear Lake HS Varsity"
     }
   },
   "academics": {
@@ -56,7 +64,8 @@
       "end_year": null
     },
     {
-      "team": "htx-ecnl"
+      "team": "htx-ecnl",
+      "club_season": "2025–26"
     },
     {
       "team": "htx-gold",
@@ -67,23 +76,59 @@
       "club_season": "2023–24"
     },
     {
+      "team": "dynamo-orange",
+      "club_season": "2022–23"
+    },
+    {
       "team": "clear-lake"
     }
   ],
   "club_seasons": [
     {
+      "season": "2025–26",
+      "team": "htx-ecnl",
+      "positions": [
+        "ST",
+        "RW"
+      ],
+      "games": 11,
+      "goals": 10,
+      "assists": 6,
+      "substitute_games": 5
+    },
+    {
       "season": "2024–25",
       "team": "htx-gold",
-      "appearances": 18,
-      "goals": 22,
-      "assists": 8
+      "positions": [
+        "ST",
+        "RW"
+      ],
+      "games": 23,
+      "goals": 25,
+      "assists": 14,
+      "substitute_games": 0
     },
     {
       "season": "2023–24",
       "team": "htx-south",
-      "appearances": 20,
+      "positions": [
+        "ST"
+      ],
+      "games": 20,
       "goals": 27,
       "assists": 11
+    },
+    {
+      "season": "2022–23",
+      "team": "dynamo-orange",
+      "positions": [
+        "ST",
+        "LW"
+      ],
+      "games": 32,
+      "goals": 15,
+      "assists": 11,
+      "substitute_games": 0
     }
   ],
   "featured_collegiate_season": 2026,
@@ -138,7 +183,11 @@
           "team_goals": 10,
           "opponent_goals": 0,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/ldHRt-ioomk"
+          }
         },
         {
           "date": "2026-09-07",
@@ -154,7 +203,11 @@
           "team_goals": 4,
           "opponent_goals": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/mk8CtMIf_rI"
+          }
         },
         {
           "date": "2026-09-15",
@@ -162,7 +215,11 @@
           "team_goals": 5,
           "opponent_goals": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "video": {
+            "platform": "Hudl",
+            "url": "https://fan.hudl.com/usa/ky/grayson/organization/6458/kentucky-christian/team/876084/mens-varsity-soccer/schedule?date=2026-12-01&range=Month&ss=2026&s=U2NoZWR1bGVFbnRyeTMzOTA4MDI3"
+          }
         },
         {
           "date": "2026-09-17",
@@ -178,7 +235,10 @@
           "team_goals": 9,
           "opponent_goals": 0,
           "goals": 0,
-          "assists": 2
+          "assists": 2,
+          "video": {
+            "status": "not_streamed"
+          }
         },
         {
           "date": "2026-09-24",
@@ -186,7 +246,11 @@
           "team_goals": 0,
           "opponent_goals": 0,
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/_0lMZw_i8uk"
+          }
         },
         {
           "date": "2026-09-28",
@@ -194,7 +258,11 @@
           "team_goals": 6,
           "opponent_goals": 0,
           "goals": 1,
-          "assists": 1
+          "assists": 1,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/spCD0nk1lUI"
+          }
         },
         {
           "date": "2026-10-03",
@@ -210,7 +278,11 @@
           "team_goals": 0,
           "opponent_goals": 2,
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/4Lcq8aG3jPI"
+          }
         },
         {
           "date": "2026-10-10",
@@ -226,7 +298,11 @@
           "team_goals": 5,
           "opponent_goals": 1,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/KkTRXxDDYfQ"
+          }
         },
         {
           "date": "2026-10-21",
@@ -234,7 +310,11 @@
           "team_goals": 2,
           "opponent_goals": 2,
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/XZl0MfBXORA"
+          }
         },
         {
           "date": "2026-10-24",
@@ -242,7 +322,11 @@
           "team_goals": 7,
           "opponent_goals": 0,
           "goals": 0,
-          "assists": 2
+          "assists": 2,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/RB_v9CfzMyE"
+          }
         },
         {
           "date": "2026-10-27",
@@ -250,7 +334,10 @@
           "team_goals": 17,
           "opponent_goals": 1,
           "goals": 3,
-          "assists": 0
+          "assists": 0,
+          "video": {
+            "status": "not_streamed"
+          }
         },
         {
           "date": "2026-11-05",
@@ -258,7 +345,11 @@
           "team_goals": 2,
           "opponent_goals": 0,
           "goals": 1,
-          "assists": 0
+          "assists": 0,
+          "video": {
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/live/f6B5qA8kkQU"
+          }
         },
         {
           "date": "2026-11-16",
@@ -266,7 +357,11 @@
           "team_goals": 1,
           "opponent_goals": 2,
           "goals": 0,
-          "assists": 1
+          "assists": 1,
+          "video": {
+            "platform": "NCCAA Network",
+            "url": "https://www.nccaanetwork.com/?B=4126042"
+          }
         },
         {
           "date": "2026-11-17",
@@ -274,7 +369,11 @@
           "team_goals": 1,
           "opponent_goals": 2,
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "video": {
+            "platform": "NCCAA Network",
+            "url": "https://www.nccaanetwork.com/?B=4126056"
+          }
         },
         {
           "date": "2026-11-19",
@@ -282,7 +381,11 @@
           "team_goals": 1,
           "opponent_goals": 3,
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "video": {
+            "platform": "NCCAA Network",
+            "url": "https://www.nccaanetwork.com/?B=4126066"
+          }
         }
       ],
       "featured_honor": "2026-all-region",
@@ -297,24 +400,30 @@
       "title": "NCCAA Second Team All-Region"
     },
     "2026-all-district": {
-      "year": 2026,
+      "season": "2025–26",
       "team": "clear-lake",
       "level": "high_school",
-      "title": "Second Team All-District",
-      "class_year": "Senior"
+      "title": "UIL 6A Region 3, District 24 Second Team All-District"
     },
     "2026-coachs-mvp": {
-      "year": 2026,
+      "season": "2025–26",
       "team": "clear-lake",
       "level": "high_school",
-      "title": "Coach’s MVP"
+      "title": "Clear Lake Varsity Boys Soccer Coach's Most Valuable Player",
+      "voted_by": "Coaches"
     },
     "2025-all-district": {
-      "year": 2025,
+      "season": "2024–25",
       "team": "clear-lake",
       "level": "high_school",
-      "title": "Second Team All-District",
-      "class_year": "Junior"
+      "title": "UIL 6A Region 3, District 24 Second Team All-District"
+    },
+    "2025-most-improved": {
+      "season": "2024–25",
+      "team": "clear-lake",
+      "level": "high_school",
+      "title": "Clear Lake Varsity Boys Soccer Most Improved Player",
+      "voted_by": "Coaches"
     }
   },
   "milestones": [
@@ -355,5 +464,39 @@
     "all-region": {
       "honor": "2026-all-region"
     }
-  }
+  },
+  "high_school_seasons": [
+    {
+      "season": "2025–26",
+      "team": "clear-lake-varsity",
+      "positions": [
+        "RB",
+        "RW"
+      ],
+      "games": 22,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2024–25",
+      "team": "clear-lake-varsity",
+      "positions": [
+        "LB"
+      ],
+      "games": 22,
+      "goals": 0,
+      "assists": 2
+    },
+    {
+      "season": "2023–24",
+      "team": "clear-lake-varsity",
+      "positions": [
+        "LB"
+      ],
+      "games": 2,
+      "goals": 0,
+      "assists": 0,
+      "substitute_games": 16
+    }
+  ]
 }

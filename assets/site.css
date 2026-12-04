@@ -151,3 +151,8 @@ select { color: var(--white); background: var(--panel); border: 1px solid var(--
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.film-filters { flex-wrap: wrap; margin-bottom: .75rem; }
+.film-filters select { min-width: 0; max-width: 100%; }
+#film-table td:nth-child(4), #film-table td:nth-child(7),
+#film-table td:last-child a, #match-table td:last-child a { white-space: nowrap; }

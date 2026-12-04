@@ -1,0 +1,9 @@
+        <div class="table-wrap" role="region" aria-label="$historical_title" tabindex="0">
+          <table>
+            <caption>$historical_title</caption>
+            <thead><tr><th scope="col">Season</th><th scope="col">Team</th><th scope="col">Positions</th><th scope="col">Games (Sub)</th><th scope="col">Goals</th><th scope="col">Assists</th></tr></thead>
+            <tbody>
+$historical_rows
+            </tbody>
+          </table>
+        </div>

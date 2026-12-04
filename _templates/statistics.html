@@ -67,7 +67,7 @@ $national_section      <section class="section" id="matches">
         <div class="table-wrap" role="region" aria-label="${year} match results and contributions" tabindex="0">
           <table id="match-table">
             <caption>${year} match results and contributions</caption>
-            <thead><tr><th scope="col">Date</th><th scope="col">Opponent</th><th scope="col">Result</th><th scope="col">Goals</th><th scope="col">Assists</th></tr></thead>
+            <thead><tr><th scope="col">Date</th><th scope="col">Opponent</th><th scope="col">Result</th><th scope="col">Goals</th><th scope="col">Assists</th><th scope="col">Video</th></tr></thead>
             <tbody>
 $match_rows
             </tbody>
@@ -76,15 +76,17 @@ $match_rows
       </section>
       <section class="section" id="career">
         <h2>Career record</h2>
-        <div class="table-wrap" role="region" aria-label="Collegiate and club seasons" tabindex="0">
+        <div class="table-wrap" role="region" aria-label="Collegiate seasons" tabindex="0">
           <table>
-            <caption>Collegiate and club seasons</caption>
+            <caption>Collegiate seasons</caption>
             <thead><tr><th scope="col">Season</th><th scope="col">Team</th><th scope="col">Appearances</th><th scope="col">Goals</th><th scope="col">Assists</th></tr></thead>
             <tbody>
 $career_rows
             </tbody>
           </table>
         </div>
+        <p>Games (Sub) follows the original reporting, with substitute figures shown in parentheses where supplied.</p>
+$historical_tables
       </section>
     </div>
   </main>

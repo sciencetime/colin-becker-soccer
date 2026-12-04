@@ -137,16 +137,52 @@ def national_sections(report, overall, team_short):
     return section, card, f', {org} national reporting', ', national assists ranking' if card else ''
 
 
-def match_rows(matches):
+def video_cell(match):
+    video = match.get('video', {})
+    if 'url' in video:
+        label = f"Watch Match: {match['opponent']}, {display_date(match['date'], include_year=True)} ({video['platform']})"
+        return f'<a class="text-link" href="{html(video["url"])}" aria-label="{html(label)}">Watch Match</a>'
+    return 'Not streamed' if video.get('status') == 'not_streamed' else 'No footage link supplied'
+
+
+def match_rows(matches, *, film_year=None):
     records = []
     for match in matches:
         scored, conceded = match['team_goals'], match['opponent_goals']
         result = 'W' if scored > conceded else 'L' if scored < conceded else 'T'
-        records.append((
-            display_date(match['date']), match['opponent'], f'{result} {scored}–{conceded}',
-            match['goals'], match['assists'],
-        ))
-    return rows(records)
+        day = display_date(match['date'])
+        label = day if film_year is None else film_year
+        values = [match['opponent'], f'{result} {scored}–{conceded}', match['goals'], match['assists']]
+        if film_year is not None:
+            values.insert(0, day)
+            values.append(match.get('video', {}).get('platform', '—'))
+        records.append(
+            f'              <tr><th scope="row">{html(label)}</th>{cells(values)}'
+            f'<td>{video_cell(match)}</td></tr>'
+        )
+    return '\n'.join(records)
+
+
+def games_display(record):
+    games = str(record['games'])
+    if 'substitute_games' in record:
+        games += f" ({record['substitute_games']})"
+    return games
+
+
+def historical_table(title, records, teams):
+    return template('historical.partial', {
+        'historical_title': html(title),
+        'historical_rows': rows(
+            (record['season'], teams[record['team']]['name'], '/'.join(record['positions']),
+             games_display(record), record['goals'], record['assists'])
+            for record in records
+        ),
+    })
+
+
+def select_options(values):
+    return ''.join(f'<option value="{html(value)}">{html(value)}</option>' for value in values)
 
 
 def playing_history(data, clubs):
@@ -159,8 +195,10 @@ def playing_history(data, clubs):
             detail = f"{entry['start_year']}–{end}"
         if 'club_season' in entry:
             season = clubs[(entry['team'], entry['club_season'])]
-            games = f"{season['appearances']} games, " if season['appearances'] is not None else ''
-            detail = f"{season['season']} · {games}{season['goals']} goals, {season['assists']} assists"
+            detail = (
+                f"{season['season']} · {games_display(season)} games, "
+                f"{season['goals']} goals, {season['assists']} assists"
+            )
         span = f'<span>{html(detail)}</span>' if detail else ''
         entries.append(f'          <li><strong>{html(name)}</strong>{span}</li>')
     return '\n'.join(entries)
@@ -256,19 +294,16 @@ def render(data):
         (record['year'], teams[record['team']]['name'], *(record['team_stats']['overall'][key] for key in ('appearances', 'goals', 'assists')))
         for record in sorted(seasons.values(), key=lambda entry: entry['year'], reverse=True)
     ]
-    career.extend(
-        (club['season'], teams[club['team']]['name'], club['appearances'] if club['appearances'] is not None else 'Unreported',
-         club['goals'], club['assists'])
-        for club in data['club_seasons']
-    )
-
     school_honors = []
     for honor in honors.values():
         if honor['level'] == 'high_school':
-            class_year = f"<span>{html(honor['class_year'])}</span>" if honor.get('class_year') else ''
+            vote = f"<span>Voted on by the {html(honor['voted_by'].lower())}</span>" if honor.get('voted_by') else ''
             school_honors.append(
-                f"            <li><strong>{honor['year']} {html(honor['title'])}</strong>{class_year}</li>"
+                f"            <li><strong>{html(honor['season'])} · {html(honor['title'])}</strong>{vote}</li>"
             )
+
+    film_seasons = [record for record in sorted(seasons.values(), key=lambda item: item['year'], reverse=True) if record['matches']]
+    film_opponents = sorted({match['opponent'] for record in film_seasons for match in record['matches']})
 
     feet, inches = divmod(identity['height_inches'], 12)
     return {key: html(value) for key, value in values.items()} | {
@@ -292,6 +327,13 @@ def render(data):
         'national_section': national,
         'match_rows': match_rows(season['matches']),
         'career_rows': rows(career),
+        'historical_tables': (
+            historical_table('Club seasons', data['club_seasons'], teams)
+            + historical_table('High school seasons', data['high_school_seasons'], teams)
+        ).rstrip(),
+        'film_seasons': select_options(record['year'] for record in film_seasons),
+        'film_opponents': select_options(film_opponents),
+        'film_rows': '\n'.join(match_rows(record['matches'], film_year=record['year']) for record in film_seasons),
         'high_school_honors': '\n'.join(school_honors),
         'milestones': timeline(milestones, honors),
     }

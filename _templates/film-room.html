@@ -29,17 +29,45 @@
       <div class="wrap">
         <p class="eyebrow">Video library</p>
         <h1>Film Room</h1>
-        <p class="lede">Season highlights, match footage and individual performances.</p>
+        <p class="lede">Collegiate highlights, full-match footage and historical club highlights.</p>
       </div>
     </section>
     <div class="wrap">
       <section class="section film-feature panel">
         <div class="film-placeholder" aria-hidden="true"><span class="monogram">CB</span></div>
-        <div><p class="eyebrow">${year} season</p><h2>Season highlight reel</h2><p>Highlight reel in preparation.</p></div>
+        <div><p class="eyebrow">${year} season</p><h2>Featured collegiate highlight reel</h2><p>Highlight reel in preparation.</p></div>
       </section>
-      <section class="section two-col">
-        <article class="panel"><h2>Full-match library</h2><p>Match links to be added.</p><a class="text-link" href="statistics.html#matches">View the ${year} match log</a></article>
-        <article class="panel"><h2>Individual performances</h2><p>Clip categories</p><ul class="tags"><li>Goals</li><li>Assists</li><li>Right-wing play</li></ul></article>
+      <section class="section" id="full-matches">
+        <div class="section-head">
+          <h2>Collegiate full-match library</h2>
+          <a class="text-link" href="statistics.html#matches">View the match log</a>
+        </div>
+        <p>Watch links open on the provider’s site. Hudl links may open a team schedule, and playback depends on the provider.</p>
+        <div class="filter film-filters" hidden>
+          <label for="film-season">Season</label>
+          <select id="film-season" aria-controls="film-table"><option value="">All seasons</option>$film_seasons</select>
+          <label for="film-opponent">Opponent</label>
+          <select id="film-opponent" aria-controls="film-table"><option value="">All opponents</option>$film_opponents</select>
+          <label for="film-contributions">Goal contributions</label>
+          <select id="film-contributions" aria-controls="film-table">
+            <option value="all">All matches</option><option value="contribution">Goals or assists</option>
+            <option value="goals">Goals</option><option value="assists">Assists</option>
+          </select>
+        </div>
+        <p id="film-count" class="match-count" aria-live="polite"></p>
+        <div class="table-wrap" role="region" aria-label="Collegiate full-match footage" tabindex="0">
+          <table id="film-table">
+            <caption>Collegiate match footage and contributions</caption>
+            <thead><tr><th scope="col">Season</th><th scope="col">Date</th><th scope="col">Opponent</th><th scope="col">Score</th><th scope="col">Goals</th><th scope="col">Assists</th><th scope="col">Platform</th><th scope="col">Video</th></tr></thead>
+            <tbody>
+$film_rows
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="section panel">
+        <h2>Historical club highlights</h2>
+        <p>Club highlight media will be added separately.</p>
       </section>
     </div>
   </main>
